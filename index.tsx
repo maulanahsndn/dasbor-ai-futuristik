@@ -3,6 +3,9 @@ import ReactDOM from "react-dom/client";
 import App from "./App";
 import { ThemeProvider } from "./components/ThemeProvider";
 
+// Import Firebase initialization
+import "./services/firebase";
+
 // Pastikan CSS global masuk di sini
 import "./index.css";
 

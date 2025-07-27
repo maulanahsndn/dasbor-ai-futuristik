@@ -1,0 +1,170 @@
+/* ----------------------------------------------------
+   BASE FUTURISTIC STYLES 2025+
+---------------------------------------------------- */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Sora', 'Montserrat Alternates', 'Space Grotesk', sans-serif;
+  background-color: #050505;
+  color: #e0e0e0;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at center, #0a0a0a 0%, #000 100%);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ----------------------------------------------------
+   CINEMATIC GLOW THEMES
+---------------------------------------------------- */
+:root {
+  --neon-emerald: #00ffaa;
+  --neon-crimson: #ff0044;
+  --neon-cyan: #22d3ee;
+  --glass-bg: rgba(255,255,255,0.05);
+  --glass-border: rgba(255,255,255,0.1);
+}
+
+/* Neon text effects */
+.neon-glow {
+  color: var(--neon-emerald);
+  text-shadow:
+    0 0 5px var(--neon-emerald),
+    0 0 15px var(--neon-emerald),
+    0 0 30px var(--neon-emerald);
+  transition: text-shadow 0.3s ease;
+}
+.neon-glow:hover {
+  text-shadow:
+    0 0 10px var(--neon-emerald),
+    0 0 30px var(--neon-emerald),
+    0 0 60px var(--neon-emerald);
+}
+
+/* ----------------------------------------------------
+   GLASSMORPHISM CINEMATIC CARDS
+---------------------------------------------------- */
+.glass-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 0 25px rgba(0,255,170,0.3);
+  transition: box-shadow 0.4s ease, transform 0.4s ease;
+}
+.glass-card:hover {
+  box-shadow: 0 0 40px rgba(0,255,170,0.7);
+  transform: translateY(-4px) scale(1.02);
+}
+
+/* ----------------------------------------------------
+   ANIMATIONS: FADE-IN, PARALLAX, HOLOGRAPHIC
+---------------------------------------------------- */
+@keyframes fadeInSmooth {
+  0% {
+    opacity: 0;
+    transform: translateY(15px);
+    filter: blur(5px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+.fade-in {
+  animation: fadeInSmooth 0.8s ease forwards;
+}
+
+@keyframes floatPulse {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+.float {
+  animation: floatPulse 4s ease-in-out infinite;
+}
+
+/* Parallax layer setup */
+.parallax-layer {
+  position: absolute;
+  will-change: transform;
+  pointer-events: none;
+}
+
+/* ----------------------------------------------------
+   HOLOGRAPHIC BUTTONS & LINKS
+---------------------------------------------------- */
+.btn-holo {
+  position: relative;
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  font-weight: 700;
+  border-radius: 9999px;
+  color: #000;
+  background: linear-gradient(135deg, var(--neon-emerald), var(--neon-cyan));
+  box-shadow: 0 0 10px rgba(0,255,170,0.4), 0 0 30px rgba(34,211,238,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.btn-holo:hover {
+  transform: scale(1.05) translateY(-2px);
+  box-shadow: 0 0 20px rgba(0,255,170,0.6), 0 0 50px rgba(34,211,238,0.4);
+}
+
+/* ----------------------------------------------------
+   SCROLLBAR CUSTOMIZATION (FUTURISTIC)
+---------------------------------------------------- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--neon-emerald), var(--neon-cyan));
+  border-radius: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+/* ----------------------------------------------------
+   RESPONSIVENESS + SAFE AREAS
+---------------------------------------------------- */
+@media (max-width: 640px) {
+  .glass-card {
+    border-radius: 12px;
+    padding: 1rem;
+  }
+  .btn-holo {
+    padding: 0.6rem 1.2rem;
+  }
+}
+/* Animasi progress bar */
+/* Animasi gradient background bergerak */
+@keyframes gradient-move {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.animate-gradient-move {
+  background-size: 400% 400%;
+  animation: gradient-move 12s ease infinite;
+}
+
+/* Animasi slow spin untuk efek neon bokeh */
+@keyframes spin-slow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+  animation: spin-slow 30s linear infinite;
+}

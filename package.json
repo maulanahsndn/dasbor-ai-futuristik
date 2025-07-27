@@ -1,0 +1,32 @@
+{
+  "name": "dasbor-ai-futuristik",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "homepage": "https://USERNAME.github.io/dasbor-ai-futuristik",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "powershell if (Test-Path .vite) { Remove-Item -Recurse -Force .vite }; if (Test-Path dist) { Remove-Item -Recurse -Force dist }",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "@google/genai": "^1.11.0",
+    "gsap": "^3.13.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^3.0.1",
+    "lucide-react": "^0.526.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "recharts": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "gh-pages": "^6.3.0",
+    "typescript": "~5.7.2",
+    "vite": "^6.2.0"
+  }
+}

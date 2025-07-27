@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Futuristic AI Dashboard</title>
+
+    <!-- Futuristic Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;700&family=Space+Grotesk:wght@400;700&family=Sora:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CDN for fallback -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Importmap for ESM Modules -->
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@19.1.0",
+        "react-dom": "https://esm.sh/react-dom@19.1.0",
+        "recharts": "https://esm.sh/recharts@3.1.0",
+        "lucide-react": "https://esm.sh/lucide-react@0.526.0",
+        "@google/genai": "https://esm.sh/@google/genai@1.11.0"
+      }
+    }
+    </script>
+
+    <!-- Base Cinematic Theme -->
+    <style>
+      html {
+        scroll-behavior: smooth;
+        font-family: 'Sora', 'Montserrat Alternates', 'Space Grotesk', sans-serif;
+        background-color: #0a0a0a;
+        color: #e0e0e0;
+        transition: background-color 0.5s ease, color 0.5s ease;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+        backdrop-filter: blur(10px);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow-x: hidden;
+      }
+
+      /* Glassmorphism style */
+      .glass-card {
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(20px);
+        box-shadow: 0 0 20px rgba(0, 255, 170, 0.3);
+        transition: box-shadow 0.3s ease;
+      }
+      .glass-card:hover {
+        box-shadow: 0 0 30px rgba(0, 255, 170, 0.6);
+      }
+
+      /* Neon text effect */
+      .neon-text {
+        color: #00ffaa;
+        text-shadow: 0 0 5px #00ffaa, 0 0 20px #00ffaa, 0 0 40px #00ffaa;
+      }
+      .neon-text:hover {
+        text-shadow: 0 0 10px #00ffaa, 0 0 30px #00ffaa, 0 0 60px #00ffaa;
+      }
+
+      /* Smooth fade-in */
+      @keyframes fadeInSmooth {
+        0% { opacity: 0; transform: translateY(10px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      .fade-in-smooth {
+        animation: fadeInSmooth 0.6s ease forwards;
+      }
+
+      /* THEME VARIABLES */
+      :root,
+      [data-theme="black-neon-emerald"] {
+        --color-accent: #00ffaa;
+        --color-accent-secondary: #00c88c;
+        --color-accent-tertiary: #009664;
+        background-color: #000;
+        color: #00ffaa;
+      }
+
+      [data-theme="dark-red-cinematic"] {
+        --color-accent: #8b0000;
+        --color-accent-secondary: #b22222;
+        --color-accent-tertiary: #dc143c;
+        background-color: #1a0000;
+        color: #8b0000;
+      }
+
+      [data-theme="dark-orange-cinematic"] {
+        --color-accent: #ff8c00;
+        --color-accent-secondary: #ff4500;
+        --color-accent-tertiary: #ffa54f;
+        background-color: #1a0a00;
+        color: #ff8c00;
+      }
+    </style>
+
+    <!-- Tailwind Generated CSS -->
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+
+  <body>
+    <!-- React root -->
+    <div id="root"></div>
+
+    <!-- Entry point -->
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

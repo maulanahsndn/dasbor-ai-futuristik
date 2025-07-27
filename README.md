@@ -1,14 +1,25 @@
-# Run and deploy your AI Studio app
+# 📊 Dasbor AI Futuristik
 
-This contains everything you need to run your app locally.
+Website dashboard futuristik untuk pencatatan dan analisis penjualan UMKM dengan teknologi AI tahun 2025.
 
-## Run Locally
+## 🚀 Fitur Utama
+- Visual sinematik 3D dengan React + Tailwind
+- Input produk, brand, jumlah, harga, kode
+- AI auto-deskripsi produk
+- Cetak struk kasir
+- Pelacakan pengiriman
+- Suara AI Assistant
+- Drag & drop gambar
 
-**Prerequisites:**  Node.js
+## 🔧 Teknologi
+- React + TypeScript + Vite
+- Tailwind CSS
+- Firebase / MongoDB
+- Three.js / 3D View
+- AI Assistant Integration
 
+## 📦 Instalasi
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+npm run dev
